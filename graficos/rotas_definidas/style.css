@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black; /* Mantém fundo geral preto */
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent; /* Remove fundo do cabeçalho */
+    padding: 10px 20px;
+    border-bottom: 2px solid #00A4A7; /* Linha separadora */
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header .hora {
+    font-size: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: transparent; /* Remove fundo da tabela */
+}
+
+thead {
+    background-color: transparent; /* Remove fundo do cabeçalho */
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #00A4A7; /* Linhas da tabela */
+}
+
+th {
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: transparent; /* Sem fundo alternado */
+}
+
+tbody tr:hover {
+    background-color: rgba(0, 164, 167, 0.2); /* Apenas destaque leve ao passar o mouse */
+    cursor: pointer;
+}
